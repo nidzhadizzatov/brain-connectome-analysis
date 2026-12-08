@@ -1,0 +1,21 @@
+target,method,community,mass_t20
+Left M1 proxy,Lazy random walk,0,0.028649425246193704
+Left M1 proxy,Lazy random walk,1,0.0028260542381465486
+Left M1 proxy,Lazy random walk,2,0.018038715052540174
+Left M1 proxy,Lazy random walk,3,0.3101163627094601
+Left M1 proxy,Lazy random walk,4,0.6403694427536597
+Left M1 proxy,Heat diffusion,0,0.02849060105050406
+Left M1 proxy,Heat diffusion,1,0.002934523392281075
+Left M1 proxy,Heat diffusion,2,0.01791424611134696
+Left M1 proxy,Heat diffusion,3,0.30516999050913973
+Left M1 proxy,Heat diffusion,4,0.6454906389367281
+Left DLPFC proxy,Lazy random walk,0,0.04996849371527219
+Left DLPFC proxy,Lazy random walk,1,0.0034609257766084053
+Left DLPFC proxy,Lazy random walk,2,0.02189370708436243
+Left DLPFC proxy,Lazy random walk,3,0.187818510396374
+Left DLPFC proxy,Lazy random walk,4,0.7368583630273831
+Left DLPFC proxy,Heat diffusion,0,0.049321569417059626
+Left DLPFC proxy,Heat diffusion,1,0.003581781161248004
+Left DLPFC proxy,Heat diffusion,2,0.02173265236755842
+Left DLPFC proxy,Heat diffusion,3,0.18525422684258475
+Left DLPFC proxy,Heat diffusion,4,0.7401097702115493

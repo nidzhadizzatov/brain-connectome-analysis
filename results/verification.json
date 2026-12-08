@@ -1,0 +1,15 @@
+{
+  "largest_component_nodes": 748,
+  "largest_component_edges": 11261,
+  "all_node_clustering_and_paths": "verified independently",
+  "diameter_radius_transitivity": "verified independently",
+  "global_assortativity_manual": -0.023608654977696705,
+  "eigenvector_residual": 1.9750732209219117e-06,
+  "partition_and_hemisphere_normalization": "verified",
+  "tms_mass_functions_and_operator": "verified",
+  "executed_code_cells": 10,
+  "notebook_figures": 12,
+  "weibull_global_optimum_AIC": 6559.855137305417,
+  "weibull_bootstrap_p": 0.1055,
+  "weibull_bootstrap_repetitions": 9999
+}

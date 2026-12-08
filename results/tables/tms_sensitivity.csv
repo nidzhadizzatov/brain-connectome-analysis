@@ -1,0 +1,29 @@
+target,method,variant,reached_nodes,mean_distance
+Left M1 proxy,Lazy random walk,threshold 0.1/n,477,13.367186424825292
+Left M1 proxy,Lazy random walk,threshold 1.0/n,218,13.367186424825292
+Left M1 proxy,Lazy random walk,threshold 2.0/n,149,13.367186424825292
+Left M1 proxy,Heat diffusion,threshold 0.1/n,477,13.230234899314075
+Left M1 proxy,Heat diffusion,threshold 1.0/n,217,13.230234899314075
+Left M1 proxy,Heat diffusion,threshold 2.0/n,149,13.230234899314075
+Left M1 proxy,Lazy random walk,length scale x0.5,210,11.807146443315073
+Left M1 proxy,Heat diffusion,length scale x0.5,208,11.678923214808329
+Left M1 proxy,Lazy random walk,length scale x1.0,218,13.367186424825292
+Left M1 proxy,Heat diffusion,length scale x1.0,217,13.230234899314075
+Left M1 proxy,Lazy random walk,length scale x2.0,219,14.079968793477963
+Left M1 proxy,Heat diffusion,length scale x2.0,218,13.945656990552099
+Left M1 proxy,Lazy random walk,number of fibers,162,12.615604763278442
+Left M1 proxy,Heat diffusion,number of fibers,160,12.504776236734713
+Left DLPFC proxy,Lazy random walk,threshold 0.1/n,521,20.43328145431523
+Left DLPFC proxy,Lazy random walk,threshold 1.0/n,207,20.43328145431523
+Left DLPFC proxy,Lazy random walk,threshold 2.0/n,126,20.43328145431523
+Left DLPFC proxy,Heat diffusion,threshold 0.1/n,521,20.21366075324707
+Left DLPFC proxy,Heat diffusion,threshold 1.0/n,206,20.21366075324707
+Left DLPFC proxy,Heat diffusion,threshold 2.0/n,125,20.21366075324707
+Left DLPFC proxy,Lazy random walk,length scale x0.5,175,16.274191308654583
+Left DLPFC proxy,Heat diffusion,length scale x0.5,172,16.12449592108879
+Left DLPFC proxy,Lazy random walk,length scale x1.0,207,20.43328145431523
+Left DLPFC proxy,Heat diffusion,length scale x1.0,206,20.21366075324707
+Left DLPFC proxy,Lazy random walk,length scale x2.0,212,22.653414345771992
+Left DLPFC proxy,Heat diffusion,length scale x2.0,208,22.40550031205566
+Left DLPFC proxy,Lazy random walk,number of fibers,154,21.13060247973072
+Left DLPFC proxy,Heat diffusion,number of fibers,154,20.91337882172399

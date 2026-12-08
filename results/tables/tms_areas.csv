@@ -1,0 +1,173 @@
+target,method,area,mass_t20,function
+Left M1 proxy,Lazy random walk,Brain-Stem,0.00038963478278599784,"Vital functions (breathing, heart)"
+Left M1 proxy,Lazy random walk,Left-Amygdala,0.00037822417522596127,"Emotions, fear, aggression"
+Left M1 proxy,Lazy random walk,Left-Caudate,0.009828452264408037,"Movement control, training"
+Left M1 proxy,Lazy random walk,Left-Hippocampus,0.002807565604935331,Formation of long-term memory
+Left M1 proxy,Lazy random walk,Left-Pallidum,0.004129663307018121,"Movement, regulation of motor functions"
+Left M1 proxy,Lazy random walk,Left-Putamen,0.009411043494513075,"Movement, skill formation"
+Left M1 proxy,Lazy random walk,Left-Thalamus-Proper,0.008491938033145132,Transmission of sensory signals to the cortex
+Left M1 proxy,Lazy random walk,Right-Accumbens-area,7.50273073291069e-05,"Motivation, reward system"
+Left M1 proxy,Lazy random walk,Right-Amygdala,2.8374530909859403e-05,"Emotions, fear, aggression"
+Left M1 proxy,Lazy random walk,Right-Caudate,0.001602158986013826,"Movement control, training"
+Left M1 proxy,Lazy random walk,Right-Hippocampus,0.0002900266842213138,Formation of long-term memory
+Left M1 proxy,Lazy random walk,Right-Pallidum,0.00032661645114608973,"Movement, regulation of motor functions"
+Left M1 proxy,Lazy random walk,Right-Putamen,0.0005266622267181746,"Movement, skill formation"
+Left M1 proxy,Lazy random walk,Right-Thalamus-Proper,0.0016525061791566006,Transmission of sensory signals to the cortex
+Left M1 proxy,Lazy random walk,bankssts,0.010715408670241724,"Speech analysis, sound perception"
+Left M1 proxy,Lazy random walk,caudalanteriorcingulate,0.022718527849576953,"Emotion control, decision-making"
+Left M1 proxy,Lazy random walk,caudalmiddlefrontal,0.05974868279568639,"Planning, cognitive control"
+Left M1 proxy,Lazy random walk,cuneus,0.005781770237415093,Processing of visual stimuli
+Left M1 proxy,Lazy random walk,fusiform,0.009525880212527049,Face and object recognition
+Left M1 proxy,Lazy random walk,inferiorparietal,0.04083808933026748,"Integration of hearing, vision, and attention"
+Left M1 proxy,Lazy random walk,inferiortemporal,0.004728983818015292,"Object recognition, visual image processing"
+Left M1 proxy,Lazy random walk,insula,0.04373576548118052,"Body sensations, emotions, pain perception"
+Left M1 proxy,Lazy random walk,isthmuscingulate,0.026343378206779386,"Emotions, memory, behavior regulation"
+Left M1 proxy,Lazy random walk,lateraloccipital,0.010114504805837183,Visual information processing
+Left M1 proxy,Lazy random walk,lateralorbitofrontal,0.00018800931895858241,"Emotion control, decision-making"
+Left M1 proxy,Lazy random walk,lingual,0.01451810478126458,Visual information processing
+Left M1 proxy,Lazy random walk,middletemporal,0.0033181994571418964,Processing of hearing and visual information
+Left M1 proxy,Lazy random walk,paracentral,0.03580237270774573,Control of leg and trunk movements
+Left M1 proxy,Lazy random walk,parahippocampal,0.0006776419119926623,"Memory, spatial orientation"
+Left M1 proxy,Lazy random walk,parsopercularis,0.03555301081222358,"Speech production, sound processing"
+Left M1 proxy,Lazy random walk,parstriangularis,0.0038647397555644555,"Speech processing, language comprehension"
+Left M1 proxy,Lazy random walk,pericalcarine,0.006313486620080976,"Primary visual cortex, image processing"
+Left M1 proxy,Lazy random walk,postcentral,0.08077778544214216,"Sensory information, sense of touch"
+Left M1 proxy,Lazy random walk,posteriorcingulate,0.038553591987455955,"Memory, attention, orientation"
+Left M1 proxy,Lazy random walk,precentral,0.1270007821197473,Movement control (motor cortex)
+Left M1 proxy,Lazy random walk,precuneus,0.06553097989782844,"Consciousness, self-awareness, attention"
+Left M1 proxy,Lazy random walk,rostralanteriorcingulate,0.00175786128601511,"Emotions, behavior control"
+Left M1 proxy,Lazy random walk,rostralmiddlefrontal,0.041691397636606425,"Planning, decision-making"
+Left M1 proxy,Lazy random walk,superiorfrontal,0.11913049579895146,"Attention control, motor planning"
+Left M1 proxy,Lazy random walk,superiorparietal,0.07268576992251767,"Spatial perception, attention"
+Left M1 proxy,Lazy random walk,superiortemporal,0.008270465522418365,Speech and sound processing
+Left M1 proxy,Lazy random walk,supramarginal,0.06886074485703499,"Speech comprehension, sensorimotor integration"
+Left M1 proxy,Lazy random walk,transversetemporal,0.0013156747292561006,Sound and speech analysis
+Left M1 proxy,Heat diffusion,Brain-Stem,0.0003816476437717955,"Vital functions (breathing, heart)"
+Left M1 proxy,Heat diffusion,Left-Amygdala,0.0003780537706410788,"Emotions, fear, aggression"
+Left M1 proxy,Heat diffusion,Left-Caudate,0.009801918903135028,"Movement control, training"
+Left M1 proxy,Heat diffusion,Left-Hippocampus,0.002755052439552316,Formation of long-term memory
+Left M1 proxy,Heat diffusion,Left-Pallidum,0.004140362451924862,"Movement, regulation of motor functions"
+Left M1 proxy,Heat diffusion,Left-Putamen,0.009431987242761532,"Movement, skill formation"
+Left M1 proxy,Heat diffusion,Left-Thalamus-Proper,0.008483486203752597,Transmission of sensory signals to the cortex
+Left M1 proxy,Heat diffusion,Right-Accumbens-area,7.461823299637783e-05,"Motivation, reward system"
+Left M1 proxy,Heat diffusion,Right-Amygdala,2.7974886345759636e-05,"Emotions, fear, aggression"
+Left M1 proxy,Heat diffusion,Right-Caudate,0.0015822643603800545,"Movement control, training"
+Left M1 proxy,Heat diffusion,Right-Hippocampus,0.00028593100045114255,Formation of long-term memory
+Left M1 proxy,Heat diffusion,Right-Pallidum,0.00032242844394419123,"Movement, regulation of motor functions"
+Left M1 proxy,Heat diffusion,Right-Putamen,0.0005222147134865389,"Movement, skill formation"
+Left M1 proxy,Heat diffusion,Right-Thalamus-Proper,0.001631519973056626,Transmission of sensory signals to the cortex
+Left M1 proxy,Heat diffusion,bankssts,0.010471737940911443,"Speech analysis, sound perception"
+Left M1 proxy,Heat diffusion,caudalanteriorcingulate,0.022479586600652905,"Emotion control, decision-making"
+Left M1 proxy,Heat diffusion,caudalmiddlefrontal,0.06015659975877483,"Planning, cognitive control"
+Left M1 proxy,Heat diffusion,cuneus,0.005711015722181264,Processing of visual stimuli
+Left M1 proxy,Heat diffusion,fusiform,0.00934989939270727,Face and object recognition
+Left M1 proxy,Heat diffusion,inferiorparietal,0.03995233015742522,"Integration of hearing, vision, and attention"
+Left M1 proxy,Heat diffusion,inferiortemporal,0.004637709671087858,"Object recognition, visual image processing"
+Left M1 proxy,Heat diffusion,insula,0.04398871592985832,"Body sensations, emotions, pain perception"
+Left M1 proxy,Heat diffusion,isthmuscingulate,0.025837568928640902,"Emotions, memory, behavior regulation"
+Left M1 proxy,Heat diffusion,lateraloccipital,0.010113950371849867,Visual information processing
+Left M1 proxy,Heat diffusion,lateralorbitofrontal,0.0001869873761100399,"Emotion control, decision-making"
+Left M1 proxy,Heat diffusion,lingual,0.014319670089015444,Visual information processing
+Left M1 proxy,Heat diffusion,middletemporal,0.00324797675606871,Processing of hearing and visual information
+Left M1 proxy,Heat diffusion,paracentral,0.03637818133391401,Control of leg and trunk movements
+Left M1 proxy,Heat diffusion,parahippocampal,0.0006582937858696809,"Memory, spatial orientation"
+Left M1 proxy,Heat diffusion,parsopercularis,0.03560547023087404,"Speech production, sound processing"
+Left M1 proxy,Heat diffusion,parstriangularis,0.003829683253754653,"Speech processing, language comprehension"
+Left M1 proxy,Heat diffusion,pericalcarine,0.006271413214412663,"Primary visual cortex, image processing"
+Left M1 proxy,Heat diffusion,postcentral,0.08223788518022941,"Sensory information, sense of touch"
+Left M1 proxy,Heat diffusion,posteriorcingulate,0.038344189172591525,"Memory, attention, orientation"
+Left M1 proxy,Heat diffusion,precentral,0.13093334928405678,Movement control (motor cortex)
+Left M1 proxy,Heat diffusion,precuneus,0.06430792884966624,"Consciousness, self-awareness, attention"
+Left M1 proxy,Heat diffusion,rostralanteriorcingulate,0.0017150933925434602,"Emotions, behavior control"
+Left M1 proxy,Heat diffusion,rostralmiddlefrontal,0.04100162127170604,"Planning, decision-making"
+Left M1 proxy,Heat diffusion,superiorfrontal,0.11786801752050857,"Attention control, motor planning"
+Left M1 proxy,Heat diffusion,superiorparietal,0.0719400631884475,"Spatial perception, attention"
+Left M1 proxy,Heat diffusion,superiortemporal,0.008086517172063396,Speech and sound processing
+Left M1 proxy,Heat diffusion,supramarginal,0.06925339059482115,"Speech comprehension, sensorimotor integration"
+Left M1 proxy,Heat diffusion,transversetemporal,0.0012956935930569947,Sound and speech analysis
+Left DLPFC proxy,Lazy random walk,Brain-Stem,0.00032101096891769043,"Vital functions (breathing, heart)"
+Left DLPFC proxy,Lazy random walk,Left-Amygdala,0.00042385453955285317,"Emotions, fear, aggression"
+Left DLPFC proxy,Lazy random walk,Left-Caudate,0.012854958584902213,"Movement control, training"
+Left DLPFC proxy,Lazy random walk,Left-Hippocampus,0.0019452753040722407,Formation of long-term memory
+Left DLPFC proxy,Lazy random walk,Left-Pallidum,0.004436170445906531,"Movement, regulation of motor functions"
+Left DLPFC proxy,Lazy random walk,Left-Putamen,0.011300814858590419,"Movement, skill formation"
+Left DLPFC proxy,Lazy random walk,Left-Thalamus-Proper,0.007974715707887922,Transmission of sensory signals to the cortex
+Left DLPFC proxy,Lazy random walk,Right-Accumbens-area,7.349777251123996e-05,"Motivation, reward system"
+Left DLPFC proxy,Lazy random walk,Right-Amygdala,3.947192574110027e-05,"Emotions, fear, aggression"
+Left DLPFC proxy,Lazy random walk,Right-Caudate,0.002495217893383994,"Movement control, training"
+Left DLPFC proxy,Lazy random walk,Right-Hippocampus,0.0003154811304101696,Formation of long-term memory
+Left DLPFC proxy,Lazy random walk,Right-Pallidum,0.00047815343444616143,"Movement, regulation of motor functions"
+Left DLPFC proxy,Lazy random walk,Right-Putamen,0.0008257115525266848,"Movement, skill formation"
+Left DLPFC proxy,Lazy random walk,Right-Thalamus-Proper,0.001956031346598237,Transmission of sensory signals to the cortex
+Left DLPFC proxy,Lazy random walk,bankssts,0.006338392406226256,"Speech analysis, sound perception"
+Left DLPFC proxy,Lazy random walk,caudalanteriorcingulate,0.03777723389108677,"Emotion control, decision-making"
+Left DLPFC proxy,Lazy random walk,caudalmiddlefrontal,0.08028529584864566,"Planning, cognitive control"
+Left DLPFC proxy,Lazy random walk,cuneus,0.0029699458887795386,Processing of visual stimuli
+Left DLPFC proxy,Lazy random walk,fusiform,0.005676566205120958,Face and object recognition
+Left DLPFC proxy,Lazy random walk,inferiorparietal,0.02467719049004518,"Integration of hearing, vision, and attention"
+Left DLPFC proxy,Lazy random walk,inferiortemporal,0.0027441993211018865,"Object recognition, visual image processing"
+Left DLPFC proxy,Lazy random walk,insula,0.04373402138670929,"Body sensations, emotions, pain perception"
+Left DLPFC proxy,Lazy random walk,isthmuscingulate,0.018589468343208695,"Emotions, memory, behavior regulation"
+Left DLPFC proxy,Lazy random walk,lateraloccipital,0.005530557666307455,Visual information processing
+Left DLPFC proxy,Lazy random walk,lateralorbitofrontal,0.00025791783466533216,"Emotion control, decision-making"
+Left DLPFC proxy,Lazy random walk,lingual,0.008520695234874535,Visual information processing
+Left DLPFC proxy,Lazy random walk,middletemporal,0.0019178436421733675,Processing of hearing and visual information
+Left DLPFC proxy,Lazy random walk,paracentral,0.02971904306245632,Control of leg and trunk movements
+Left DLPFC proxy,Lazy random walk,parahippocampal,0.0004645827602249743,"Memory, spatial orientation"
+Left DLPFC proxy,Lazy random walk,parsopercularis,0.04674229350122373,"Speech production, sound processing"
+Left DLPFC proxy,Lazy random walk,parstriangularis,0.0060322041972877315,"Speech processing, language comprehension"
+Left DLPFC proxy,Lazy random walk,pericalcarine,0.0033193370717440824,"Primary visual cortex, image processing"
+Left DLPFC proxy,Lazy random walk,postcentral,0.05371386957896133,"Sensory information, sense of touch"
+Left DLPFC proxy,Lazy random walk,posteriorcingulate,0.038668010390430746,"Memory, attention, orientation"
+Left DLPFC proxy,Lazy random walk,precentral,0.11255233064684715,Movement control (motor cortex)
+Left DLPFC proxy,Lazy random walk,precuneus,0.04126529660125018,"Consciousness, self-awareness, attention"
+Left DLPFC proxy,Lazy random walk,rostralanteriorcingulate,0.0038663105524350916,"Emotions, behavior control"
+Left DLPFC proxy,Lazy random walk,rostralmiddlefrontal,0.08181053540387366,"Planning, decision-making"
+Left DLPFC proxy,Lazy random walk,superiorfrontal,0.20357015665741288,"Attention control, motor planning"
+Left DLPFC proxy,Lazy random walk,superiorparietal,0.045390073564188275,"Spatial perception, attention"
+Left DLPFC proxy,Lazy random walk,superiortemporal,0.004940265395404128,Speech and sound processing
+Left DLPFC proxy,Lazy random walk,supramarginal,0.042391988459212514,"Speech comprehension, sensorimotor integration"
+Left DLPFC proxy,Lazy random walk,transversetemporal,0.0010940085326548619,Sound and speech analysis
+Left DLPFC proxy,Heat diffusion,Brain-Stem,0.0003159200298675239,"Vital functions (breathing, heart)"
+Left DLPFC proxy,Heat diffusion,Left-Amygdala,0.00042999834329505033,"Emotions, fear, aggression"
+Left DLPFC proxy,Heat diffusion,Left-Caudate,0.01308060239062518,"Movement control, training"
+Left DLPFC proxy,Heat diffusion,Left-Hippocampus,0.0019285334087345272,Formation of long-term memory
+Left DLPFC proxy,Heat diffusion,Left-Pallidum,0.004480426428262334,"Movement, regulation of motor functions"
+Left DLPFC proxy,Heat diffusion,Left-Putamen,0.011542812103751354,"Movement, skill formation"
+Left DLPFC proxy,Heat diffusion,Left-Thalamus-Proper,0.007937628772523677,Transmission of sensory signals to the cortex
+Left DLPFC proxy,Heat diffusion,Right-Accumbens-area,7.286727593597289e-05,"Motivation, reward system"
+Left DLPFC proxy,Heat diffusion,Right-Amygdala,3.883775782588336e-05,"Emotions, fear, aggression"
+Left DLPFC proxy,Heat diffusion,Right-Caudate,0.0024966997039450327,"Movement control, training"
+Left DLPFC proxy,Heat diffusion,Right-Hippocampus,0.0003116201447797213,Formation of long-term memory
+Left DLPFC proxy,Heat diffusion,Right-Pallidum,0.00047097974294419125,"Movement, regulation of motor functions"
+Left DLPFC proxy,Heat diffusion,Right-Putamen,0.0008134551408618204,"Movement, skill formation"
+Left DLPFC proxy,Heat diffusion,Right-Thalamus-Proper,0.0019444511299935633,Transmission of sensory signals to the cortex
+Left DLPFC proxy,Heat diffusion,bankssts,0.006277784146127004,"Speech analysis, sound perception"
+Left DLPFC proxy,Heat diffusion,caudalanteriorcingulate,0.03835249473084405,"Emotion control, decision-making"
+Left DLPFC proxy,Heat diffusion,caudalmiddlefrontal,0.08053945162983686,"Planning, cognitive control"
+Left DLPFC proxy,Heat diffusion,cuneus,0.003030885466510562,Processing of visual stimuli
+Left DLPFC proxy,Heat diffusion,fusiform,0.005697112957847663,Face and object recognition
+Left DLPFC proxy,Heat diffusion,inferiorparietal,0.02442084386668938,"Integration of hearing, vision, and attention"
+Left DLPFC proxy,Heat diffusion,inferiortemporal,0.0027524109420903175,"Object recognition, visual image processing"
+Left DLPFC proxy,Heat diffusion,insula,0.04392747020989874,"Body sensations, emotions, pain perception"
+Left DLPFC proxy,Heat diffusion,isthmuscingulate,0.018252626287929962,"Emotions, memory, behavior regulation"
+Left DLPFC proxy,Heat diffusion,lateraloccipital,0.005710696323411352,Visual information processing
+Left DLPFC proxy,Heat diffusion,lateralorbitofrontal,0.0002602100632133282,"Emotion control, decision-making"
+Left DLPFC proxy,Heat diffusion,lingual,0.008579123486965066,Visual information processing
+Left DLPFC proxy,Heat diffusion,middletemporal,0.001916070115986523,Processing of hearing and visual information
+Left DLPFC proxy,Heat diffusion,paracentral,0.028939294075473965,Control of leg and trunk movements
+Left DLPFC proxy,Heat diffusion,parahippocampal,0.0004590650677907353,"Memory, spatial orientation"
+Left DLPFC proxy,Heat diffusion,parsopercularis,0.047959560863012236,"Speech production, sound processing"
+Left DLPFC proxy,Heat diffusion,parstriangularis,0.0062309193616429245,"Speech processing, language comprehension"
+Left DLPFC proxy,Heat diffusion,pericalcarine,0.00340649613562849,"Primary visual cortex, image processing"
+Left DLPFC proxy,Heat diffusion,postcentral,0.05233022181576951,"Sensory information, sense of touch"
+Left DLPFC proxy,Heat diffusion,posteriorcingulate,0.038393770627984124,"Memory, attention, orientation"
+Left DLPFC proxy,Heat diffusion,precentral,0.11064840397198909,Movement control (motor cortex)
+Left DLPFC proxy,Heat diffusion,precuneus,0.04043552565034557,"Consciousness, self-awareness, attention"
+Left DLPFC proxy,Heat diffusion,rostralanteriorcingulate,0.003973097145965973,"Emotions, behavior control"
+Left DLPFC proxy,Heat diffusion,rostralmiddlefrontal,0.08636942333112571,"Planning, decision-making"
+Left DLPFC proxy,Heat diffusion,superiorfrontal,0.2036174806777165,"Attention control, motor planning"
+Left DLPFC proxy,Heat diffusion,superiorparietal,0.044397273922969285,"Spatial perception, attention"
+Left DLPFC proxy,Heat diffusion,superiortemporal,0.0048640898577734975,Speech and sound processing
+Left DLPFC proxy,Heat diffusion,supramarginal,0.04130288106674543,"Speech comprehension, sensorimotor integration"
+Left DLPFC proxy,Heat diffusion,transversetemporal,0.001090483827370389,Sound and speech analysis
